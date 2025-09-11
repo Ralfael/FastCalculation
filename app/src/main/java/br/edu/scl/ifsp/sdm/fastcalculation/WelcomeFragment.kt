@@ -48,7 +48,6 @@ class WelcomeFragment : Fragment() {
             }
     }
 
-    // Restart foi removido.
     override fun onPrepareOptionsMenu(menu: Menu) {
             super.onPrepareOptionsMenu(menu)
             menu.findItem(R.id.restartGameMi).isVisible = false
