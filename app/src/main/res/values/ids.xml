@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="roundsSp" type="id">roundsSp</item>
+    <item name="roundsTv" type="id">roundsTv</item>
+    <item name="roundIntervalRg" type="id">roundIntervalRg</item>
+</resources>
