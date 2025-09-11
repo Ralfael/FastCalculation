@@ -18,12 +18,10 @@ class CalculationGame(private val rounds: Int) {
             var op1 = random.nextInt(INITIAL_VALUE, FINAL_VALUE + 1)
             var op2 = random.nextInt(INITIAL_VALUE, FINAL_VALUE + 1)
 
-            // Garantindo a distância mínima para ter alternativas
             while (Math.abs(op1 - op2) < 2) {
                 op2 = random.nextInt(INITIAL_VALUE, FINAL_VALUE + 1)
             }
 
-            // Garantindo op1 sempre maior (opcional)
             val x = op2
             op2 = op2.coerceAtMost(op1)
             op1 = x.coerceAtLeast(op1)
