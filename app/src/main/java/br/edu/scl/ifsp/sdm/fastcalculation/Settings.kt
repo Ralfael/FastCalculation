@@ -1,12 +1,11 @@
-package br.edu.ifsp.scl.fastcalculation
+package br.edu.scl.ifsp.sdm.fastcalculation
 
-import kotlinx.os.Parcelable
+import android.os.Parcelable
 import kotlinx.android.parcel.Parcelize
 
 @Parcelize
-data class Settings(
+data class Settings (
     val playerName: String = "",
     val rounds: Int = 0,
     val roundInterval: Long = 0L
-
-) : Parcelable
+): Parcelable

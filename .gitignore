@@ -13,3 +13,15 @@
 .externalNativeBuild
 .cxx
 local.properties
+*.apk
+*.ap_
+*.aab
+/data/
+/dist/
+/intermediates/
+/dex/
+/r8/
+.gradle/
+/build/
+.idea/
+.idea_config/

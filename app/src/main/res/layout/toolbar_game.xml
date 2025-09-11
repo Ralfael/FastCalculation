@@ -2,5 +2,5 @@
 <androidx.appcompat.widget.Toolbar
     xmlns:android="http://schemas.android.com/apk/res/android"
     android:id="@+id/gameTb"
-    style="@style/Toolbar" />
-
+    style="@style/Toolbar"
+    />
