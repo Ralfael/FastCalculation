@@ -1,5 +1,6 @@
 package br.edu.scl.ifsp.sdm.fastcalculation
 
 interface OnPlayGame {
-    open fun onPlayGame()
+    fun onPlayGame()
+    fun onGameOver(points: Float)
 }

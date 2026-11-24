@@ -37,6 +37,7 @@ class GameActivity : AppCompatActivity(), OnPlayGame {
     override fun onOptionsItemSelected(item: MenuItem): Boolean {
         return when (item.itemId) {
             R.id.restartGameMi -> {
+                onPlayGame()
                 true
             }
             R.id.exitMi -> {
@@ -51,5 +52,9 @@ class GameActivity : AppCompatActivity(), OnPlayGame {
 
     override fun onPlayGame() {
         supportFragmentManager.beginTransaction().replace(R.id.gameFl, GameFragment.newInstance(settings)).commit()
+    }
+
+    override fun onGameOver(points: Float) {
+        supportFragmentManager.beginTransaction().replace(R.id.gameFl, ResultFragment.newInstance(points, settings)).commit()
     }
 }

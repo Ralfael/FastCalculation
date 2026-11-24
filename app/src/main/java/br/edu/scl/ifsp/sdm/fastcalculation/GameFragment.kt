@@ -76,16 +76,9 @@ class GameFragment : Fragment() {
             }
             startRoundTime  = System.currentTimeMillis()
         } else {
-    with(fragmentGameBinding) {
-        roundTv.text = getString(R.string.points)
-        val points = hits * 10f / (totalGameTime / 1000L)
-        "%.1f".format(points).also {
-            questionTv.text = it
-        }
-        alternativeOneBt.visibility = View.GONE
-        alternativeTwoBt.visibility = View.GONE
-        alternativeThreeBt.visibility = View.GONE
-    }
+            val totalSeconds = totalGameTime / 1000L
+            val points = hits * 10f / totalSeconds.coerceAtLeast(1L)
+            (context as? OnPlayGame)?.onGameOver(points)
         }
     }
 }
